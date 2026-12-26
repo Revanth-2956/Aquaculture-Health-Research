@@ -1,0 +1,97 @@
+Level,Model,Actual,Predicted,Count
+Image,Dummy Classifier,Bacterial Gill Diseases,Bacterial Gill Diseases,0
+Image,Dummy Classifier,Bacterial Gill Diseases,Bacterial Red Diseases,275
+Image,Dummy Classifier,Bacterial Gill Diseases,Epizootic Ulcerative Syndrome (EUS),0
+Image,Dummy Classifier,Bacterial Gill Diseases,Healthy Fish,0
+Image,Dummy Classifier,Bacterial Red Diseases,Bacterial Gill Diseases,0
+Image,Dummy Classifier,Bacterial Red Diseases,Bacterial Red Diseases,653
+Image,Dummy Classifier,Bacterial Red Diseases,Epizootic Ulcerative Syndrome (EUS),0
+Image,Dummy Classifier,Bacterial Red Diseases,Healthy Fish,0
+Image,Dummy Classifier,Epizootic Ulcerative Syndrome (EUS),Bacterial Gill Diseases,0
+Image,Dummy Classifier,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,332
+Image,Dummy Classifier,Epizootic Ulcerative Syndrome (EUS),Epizootic Ulcerative Syndrome (EUS),0
+Image,Dummy Classifier,Epizootic Ulcerative Syndrome (EUS),Healthy Fish,0
+Image,Dummy Classifier,Healthy Fish,Bacterial Gill Diseases,0
+Image,Dummy Classifier,Healthy Fish,Bacterial Red Diseases,877
+Image,Dummy Classifier,Healthy Fish,Epizootic Ulcerative Syndrome (EUS),0
+Image,Dummy Classifier,Healthy Fish,Healthy Fish,0
+Image,SVM,Bacterial Gill Diseases,Bacterial Gill Diseases,128
+Image,SVM,Bacterial Gill Diseases,Bacterial Red Diseases,88
+Image,SVM,Bacterial Gill Diseases,Epizootic Ulcerative Syndrome (EUS),20
+Image,SVM,Bacterial Gill Diseases,Healthy Fish,39
+Image,SVM,Bacterial Red Diseases,Bacterial Gill Diseases,18
+Image,SVM,Bacterial Red Diseases,Bacterial Red Diseases,499
+Image,SVM,Bacterial Red Diseases,Epizootic Ulcerative Syndrome (EUS),74
+Image,SVM,Bacterial Red Diseases,Healthy Fish,62
+Image,SVM,Epizootic Ulcerative Syndrome (EUS),Bacterial Gill Diseases,40
+Image,SVM,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,185
+Image,SVM,Epizootic Ulcerative Syndrome (EUS),Epizootic Ulcerative Syndrome (EUS),76
+Image,SVM,Epizootic Ulcerative Syndrome (EUS),Healthy Fish,31
+Image,SVM,Healthy Fish,Bacterial Gill Diseases,31
+Image,SVM,Healthy Fish,Bacterial Red Diseases,39
+Image,SVM,Healthy Fish,Epizootic Ulcerative Syndrome (EUS),1
+Image,SVM,Healthy Fish,Healthy Fish,806
+Image,Random Forest,Bacterial Gill Diseases,Bacterial Gill Diseases,88
+Image,Random Forest,Bacterial Gill Diseases,Bacterial Red Diseases,34
+Image,Random Forest,Bacterial Gill Diseases,Epizootic Ulcerative Syndrome (EUS),2
+Image,Random Forest,Bacterial Gill Diseases,Healthy Fish,151
+Image,Random Forest,Bacterial Red Diseases,Bacterial Gill Diseases,9
+Image,Random Forest,Bacterial Red Diseases,Bacterial Red Diseases,495
+Image,Random Forest,Bacterial Red Diseases,Epizootic Ulcerative Syndrome (EUS),30
+Image,Random Forest,Bacterial Red Diseases,Healthy Fish,119
+Image,Random Forest,Epizootic Ulcerative Syndrome (EUS),Bacterial Gill Diseases,8
+Image,Random Forest,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,224
+Image,Random Forest,Epizootic Ulcerative Syndrome (EUS),Epizootic Ulcerative Syndrome (EUS),35
+Image,Random Forest,Epizootic Ulcerative Syndrome (EUS),Healthy Fish,65
+Image,Random Forest,Healthy Fish,Bacterial Gill Diseases,14
+Image,Random Forest,Healthy Fish,Bacterial Red Diseases,5
+Image,Random Forest,Healthy Fish,Epizootic Ulcerative Syndrome (EUS),0
+Image,Random Forest,Healthy Fish,Healthy Fish,858
+Specimen,Dummy Classifier,Bacterial Gill Diseases,Bacterial Gill Diseases,0
+Specimen,Dummy Classifier,Bacterial Gill Diseases,Bacterial Red Diseases,27
+Specimen,Dummy Classifier,Bacterial Gill Diseases,Epizootic Ulcerative Syndrome (EUS),0
+Specimen,Dummy Classifier,Bacterial Gill Diseases,Healthy Fish,0
+Specimen,Dummy Classifier,Bacterial Red Diseases,Bacterial Gill Diseases,0
+Specimen,Dummy Classifier,Bacterial Red Diseases,Bacterial Red Diseases,35
+Specimen,Dummy Classifier,Bacterial Red Diseases,Epizootic Ulcerative Syndrome (EUS),0
+Specimen,Dummy Classifier,Bacterial Red Diseases,Healthy Fish,0
+Specimen,Dummy Classifier,Epizootic Ulcerative Syndrome (EUS),Bacterial Gill Diseases,0
+Specimen,Dummy Classifier,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,14
+Specimen,Dummy Classifier,Epizootic Ulcerative Syndrome (EUS),Epizootic Ulcerative Syndrome (EUS),0
+Specimen,Dummy Classifier,Epizootic Ulcerative Syndrome (EUS),Healthy Fish,0
+Specimen,Dummy Classifier,Healthy Fish,Bacterial Gill Diseases,0
+Specimen,Dummy Classifier,Healthy Fish,Bacterial Red Diseases,10
+Specimen,Dummy Classifier,Healthy Fish,Epizootic Ulcerative Syndrome (EUS),0
+Specimen,Dummy Classifier,Healthy Fish,Healthy Fish,0
+Specimen,SVM,Bacterial Gill Diseases,Bacterial Gill Diseases,14
+Specimen,SVM,Bacterial Gill Diseases,Bacterial Red Diseases,8
+Specimen,SVM,Bacterial Gill Diseases,Epizootic Ulcerative Syndrome (EUS),1
+Specimen,SVM,Bacterial Gill Diseases,Healthy Fish,4
+Specimen,SVM,Bacterial Red Diseases,Bacterial Gill Diseases,0
+Specimen,SVM,Bacterial Red Diseases,Bacterial Red Diseases,32
+Specimen,SVM,Bacterial Red Diseases,Epizootic Ulcerative Syndrome (EUS),2
+Specimen,SVM,Bacterial Red Diseases,Healthy Fish,1
+Specimen,SVM,Epizootic Ulcerative Syndrome (EUS),Bacterial Gill Diseases,2
+Specimen,SVM,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,9
+Specimen,SVM,Epizootic Ulcerative Syndrome (EUS),Epizootic Ulcerative Syndrome (EUS),2
+Specimen,SVM,Epizootic Ulcerative Syndrome (EUS),Healthy Fish,1
+Specimen,SVM,Healthy Fish,Bacterial Gill Diseases,0
+Specimen,SVM,Healthy Fish,Bacterial Red Diseases,0
+Specimen,SVM,Healthy Fish,Epizootic Ulcerative Syndrome (EUS),0
+Specimen,SVM,Healthy Fish,Healthy Fish,10
+Specimen,Random Forest,Bacterial Gill Diseases,Bacterial Gill Diseases,10
+Specimen,Random Forest,Bacterial Gill Diseases,Bacterial Red Diseases,3
+Specimen,Random Forest,Bacterial Gill Diseases,Epizootic Ulcerative Syndrome (EUS),0
+Specimen,Random Forest,Bacterial Gill Diseases,Healthy Fish,14
+Specimen,Random Forest,Bacterial Red Diseases,Bacterial Gill Diseases,0
+Specimen,Random Forest,Bacterial Red Diseases,Bacterial Red Diseases,28
+Specimen,Random Forest,Bacterial Red Diseases,Epizootic Ulcerative Syndrome (EUS),2
+Specimen,Random Forest,Bacterial Red Diseases,Healthy Fish,5
+Specimen,Random Forest,Epizootic Ulcerative Syndrome (EUS),Bacterial Gill Diseases,0
+Specimen,Random Forest,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,12
+Specimen,Random Forest,Epizootic Ulcerative Syndrome (EUS),Epizootic Ulcerative Syndrome (EUS),0
+Specimen,Random Forest,Epizootic Ulcerative Syndrome (EUS),Healthy Fish,2
+Specimen,Random Forest,Healthy Fish,Bacterial Gill Diseases,0
+Specimen,Random Forest,Healthy Fish,Bacterial Red Diseases,0
+Specimen,Random Forest,Healthy Fish,Epizootic Ulcerative Syndrome (EUS),0
+Specimen,Random Forest,Healthy Fish,Healthy Fish,10

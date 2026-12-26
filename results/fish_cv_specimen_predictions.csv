@@ -1,0 +1,259 @@
+Specimen,Actual,Predicted,Model,Fold
+Bacterial Gill Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_5,Bacterial Gill Diseases,Bacterial Red Diseases,Dummy Classifier,1
+Bacterial Gill Diseases/Rui_(Labeo rohita)/Fish_11,Bacterial Gill Diseases,Bacterial Red Diseases,Dummy Classifier,1
+Bacterial Gill Diseases/Rui_(Labeo rohita)/Fish_12,Bacterial Gill Diseases,Bacterial Red Diseases,Dummy Classifier,1
+Bacterial Gill Diseases/Rui_(Labeo rohita)/Fish_13,Bacterial Gill Diseases,Bacterial Red Diseases,Dummy Classifier,1
+Bacterial Gill Diseases/Rui_(Labeo rohita)/Fish_14,Bacterial Gill Diseases,Bacterial Red Diseases,Dummy Classifier,1
+Bacterial Gill Diseases/Rui_(Labeo rohita)/Fish_17,Bacterial Gill Diseases,Bacterial Red Diseases,Dummy Classifier,1
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_30,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,1
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_32,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,1
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_40,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,1
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_44,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,1
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_48,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,1
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_50,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,1
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_51,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,1
+Epizootic Ulcerative Syndrome (EUS)/Rui_(Labeo rohita)/Fish_73,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,Dummy Classifier,1
+Epizootic Ulcerative Syndrome (EUS)/Silver_carp_(Hypophthalmichthys molitrix)/Fish_75,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,Dummy Classifier,1
+Epizootic Ulcerative Syndrome (EUS)/Silver_carp_(Hypophthalmichthys molitrix)/Fish_76,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,Dummy Classifier,1
+Healthy Fish/Rui_(Labeo rohita)/Fish_80,Healthy Fish,Bacterial Red Diseases,Dummy Classifier,1
+Healthy Fish/Silver_carp_(Hypophthalmichthys molitrix)/Fish_86,Healthy Fish,Bacterial Red Diseases,Dummy Classifier,1
+Bacterial Gill Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_5,Bacterial Gill Diseases,Bacterial Red Diseases,SVM,1
+Bacterial Gill Diseases/Rui_(Labeo rohita)/Fish_11,Bacterial Gill Diseases,Healthy Fish,SVM,1
+Bacterial Gill Diseases/Rui_(Labeo rohita)/Fish_12,Bacterial Gill Diseases,Bacterial Gill Diseases,SVM,1
+Bacterial Gill Diseases/Rui_(Labeo rohita)/Fish_13,Bacterial Gill Diseases,Bacterial Gill Diseases,SVM,1
+Bacterial Gill Diseases/Rui_(Labeo rohita)/Fish_14,Bacterial Gill Diseases,Bacterial Gill Diseases,SVM,1
+Bacterial Gill Diseases/Rui_(Labeo rohita)/Fish_17,Bacterial Gill Diseases,Bacterial Red Diseases,SVM,1
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_30,Bacterial Red Diseases,Bacterial Red Diseases,SVM,1
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_32,Bacterial Red Diseases,Bacterial Red Diseases,SVM,1
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_40,Bacterial Red Diseases,Bacterial Red Diseases,SVM,1
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_44,Bacterial Red Diseases,Bacterial Red Diseases,SVM,1
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_48,Bacterial Red Diseases,Bacterial Red Diseases,SVM,1
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_50,Bacterial Red Diseases,Bacterial Red Diseases,SVM,1
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_51,Bacterial Red Diseases,Bacterial Red Diseases,SVM,1
+Epizootic Ulcerative Syndrome (EUS)/Rui_(Labeo rohita)/Fish_73,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,SVM,1
+Epizootic Ulcerative Syndrome (EUS)/Silver_carp_(Hypophthalmichthys molitrix)/Fish_75,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,SVM,1
+Epizootic Ulcerative Syndrome (EUS)/Silver_carp_(Hypophthalmichthys molitrix)/Fish_76,Epizootic Ulcerative Syndrome (EUS),Healthy Fish,SVM,1
+Healthy Fish/Rui_(Labeo rohita)/Fish_80,Healthy Fish,Healthy Fish,SVM,1
+Healthy Fish/Silver_carp_(Hypophthalmichthys molitrix)/Fish_86,Healthy Fish,Healthy Fish,SVM,1
+Bacterial Gill Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_5,Bacterial Gill Diseases,Healthy Fish,Random Forest,1
+Bacterial Gill Diseases/Rui_(Labeo rohita)/Fish_11,Bacterial Gill Diseases,Healthy Fish,Random Forest,1
+Bacterial Gill Diseases/Rui_(Labeo rohita)/Fish_12,Bacterial Gill Diseases,Bacterial Red Diseases,Random Forest,1
+Bacterial Gill Diseases/Rui_(Labeo rohita)/Fish_13,Bacterial Gill Diseases,Bacterial Gill Diseases,Random Forest,1
+Bacterial Gill Diseases/Rui_(Labeo rohita)/Fish_14,Bacterial Gill Diseases,Bacterial Gill Diseases,Random Forest,1
+Bacterial Gill Diseases/Rui_(Labeo rohita)/Fish_17,Bacterial Gill Diseases,Bacterial Red Diseases,Random Forest,1
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_30,Bacterial Red Diseases,Epizootic Ulcerative Syndrome (EUS),Random Forest,1
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_32,Bacterial Red Diseases,Bacterial Red Diseases,Random Forest,1
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_40,Bacterial Red Diseases,Bacterial Red Diseases,Random Forest,1
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_44,Bacterial Red Diseases,Bacterial Red Diseases,Random Forest,1
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_48,Bacterial Red Diseases,Bacterial Red Diseases,Random Forest,1
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_50,Bacterial Red Diseases,Bacterial Red Diseases,Random Forest,1
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_51,Bacterial Red Diseases,Bacterial Red Diseases,Random Forest,1
+Epizootic Ulcerative Syndrome (EUS)/Rui_(Labeo rohita)/Fish_73,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,Random Forest,1
+Epizootic Ulcerative Syndrome (EUS)/Silver_carp_(Hypophthalmichthys molitrix)/Fish_75,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,Random Forest,1
+Epizootic Ulcerative Syndrome (EUS)/Silver_carp_(Hypophthalmichthys molitrix)/Fish_76,Epizootic Ulcerative Syndrome (EUS),Healthy Fish,Random Forest,1
+Healthy Fish/Rui_(Labeo rohita)/Fish_80,Healthy Fish,Healthy Fish,Random Forest,1
+Healthy Fish/Silver_carp_(Hypophthalmichthys molitrix)/Fish_86,Healthy Fish,Healthy Fish,Random Forest,1
+Bacterial Gill Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_1,Bacterial Gill Diseases,Bacterial Red Diseases,Dummy Classifier,2
+Bacterial Gill Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_3,Bacterial Gill Diseases,Bacterial Red Diseases,Dummy Classifier,2
+Bacterial Gill Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_6,Bacterial Gill Diseases,Bacterial Red Diseases,Dummy Classifier,2
+Bacterial Gill Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_23,Bacterial Gill Diseases,Bacterial Red Diseases,Dummy Classifier,2
+Bacterial Gill Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_24,Bacterial Gill Diseases,Bacterial Red Diseases,Dummy Classifier,2
+Bacterial Gill Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_27,Bacterial Gill Diseases,Bacterial Red Diseases,Dummy Classifier,2
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_28,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,2
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_29,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,2
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_35,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,2
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_39,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,2
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_41,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,2
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_47,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,2
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_54,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,2
+Epizootic Ulcerative Syndrome (EUS)/Grass_carp_(Ctenopharyngodon idella)/Fish_65,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,Dummy Classifier,2
+Epizootic Ulcerative Syndrome (EUS)/Silver_carp_(Hypophthalmichthys molitrix)/Fish_74,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,Dummy Classifier,2
+Healthy Fish/Grass_carp_(Ctenopharyngodon idella)/Fish_78,Healthy Fish,Bacterial Red Diseases,Dummy Classifier,2
+Healthy Fish/Rui_(Labeo rohita)/Fish_82,Healthy Fish,Bacterial Red Diseases,Dummy Classifier,2
+Bacterial Gill Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_1,Bacterial Gill Diseases,Healthy Fish,SVM,2
+Bacterial Gill Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_3,Bacterial Gill Diseases,Bacterial Gill Diseases,SVM,2
+Bacterial Gill Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_6,Bacterial Gill Diseases,Bacterial Red Diseases,SVM,2
+Bacterial Gill Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_23,Bacterial Gill Diseases,Bacterial Gill Diseases,SVM,2
+Bacterial Gill Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_24,Bacterial Gill Diseases,Bacterial Gill Diseases,SVM,2
+Bacterial Gill Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_27,Bacterial Gill Diseases,Bacterial Gill Diseases,SVM,2
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_28,Bacterial Red Diseases,Bacterial Red Diseases,SVM,2
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_29,Bacterial Red Diseases,Bacterial Red Diseases,SVM,2
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_35,Bacterial Red Diseases,Bacterial Red Diseases,SVM,2
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_39,Bacterial Red Diseases,Bacterial Red Diseases,SVM,2
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_41,Bacterial Red Diseases,Bacterial Red Diseases,SVM,2
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_47,Bacterial Red Diseases,Bacterial Red Diseases,SVM,2
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_54,Bacterial Red Diseases,Bacterial Red Diseases,SVM,2
+Epizootic Ulcerative Syndrome (EUS)/Grass_carp_(Ctenopharyngodon idella)/Fish_65,Epizootic Ulcerative Syndrome (EUS),Epizootic Ulcerative Syndrome (EUS),SVM,2
+Epizootic Ulcerative Syndrome (EUS)/Silver_carp_(Hypophthalmichthys molitrix)/Fish_74,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,SVM,2
+Healthy Fish/Grass_carp_(Ctenopharyngodon idella)/Fish_78,Healthy Fish,Healthy Fish,SVM,2
+Healthy Fish/Rui_(Labeo rohita)/Fish_82,Healthy Fish,Healthy Fish,SVM,2
+Bacterial Gill Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_1,Bacterial Gill Diseases,Healthy Fish,Random Forest,2
+Bacterial Gill Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_3,Bacterial Gill Diseases,Healthy Fish,Random Forest,2
+Bacterial Gill Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_6,Bacterial Gill Diseases,Bacterial Red Diseases,Random Forest,2
+Bacterial Gill Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_23,Bacterial Gill Diseases,Bacterial Gill Diseases,Random Forest,2
+Bacterial Gill Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_24,Bacterial Gill Diseases,Healthy Fish,Random Forest,2
+Bacterial Gill Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_27,Bacterial Gill Diseases,Healthy Fish,Random Forest,2
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_28,Bacterial Red Diseases,Bacterial Red Diseases,Random Forest,2
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_29,Bacterial Red Diseases,Bacterial Red Diseases,Random Forest,2
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_35,Bacterial Red Diseases,Epizootic Ulcerative Syndrome (EUS),Random Forest,2
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_39,Bacterial Red Diseases,Bacterial Red Diseases,Random Forest,2
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_41,Bacterial Red Diseases,Bacterial Red Diseases,Random Forest,2
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_47,Bacterial Red Diseases,Bacterial Red Diseases,Random Forest,2
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_54,Bacterial Red Diseases,Bacterial Red Diseases,Random Forest,2
+Epizootic Ulcerative Syndrome (EUS)/Grass_carp_(Ctenopharyngodon idella)/Fish_65,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,Random Forest,2
+Epizootic Ulcerative Syndrome (EUS)/Silver_carp_(Hypophthalmichthys molitrix)/Fish_74,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,Random Forest,2
+Healthy Fish/Grass_carp_(Ctenopharyngodon idella)/Fish_78,Healthy Fish,Healthy Fish,Random Forest,2
+Healthy Fish/Rui_(Labeo rohita)/Fish_82,Healthy Fish,Healthy Fish,Random Forest,2
+Bacterial Gill Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_2,Bacterial Gill Diseases,Bacterial Red Diseases,Dummy Classifier,3
+Bacterial Gill Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_7,Bacterial Gill Diseases,Bacterial Red Diseases,Dummy Classifier,3
+Bacterial Gill Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_9,Bacterial Gill Diseases,Bacterial Red Diseases,Dummy Classifier,3
+Bacterial Gill Diseases/Rui_(Labeo rohita)/Fish_15,Bacterial Gill Diseases,Bacterial Red Diseases,Dummy Classifier,3
+Bacterial Gill Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_25,Bacterial Gill Diseases,Bacterial Red Diseases,Dummy Classifier,3
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_34,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,3
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_45,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,3
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_46,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,3
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_52,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,3
+Bacterial Red Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_55,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,3
+Bacterial Red Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_57,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,3
+Bacterial Red Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_58,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,3
+Epizootic Ulcerative Syndrome (EUS)/Rui_(Labeo rohita)/Fish_68,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,Dummy Classifier,3
+Epizootic Ulcerative Syndrome (EUS)/Rui_(Labeo rohita)/Fish_69,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,Dummy Classifier,3
+Epizootic Ulcerative Syndrome (EUS)/Rui_(Labeo rohita)/Fish_72,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,Dummy Classifier,3
+Healthy Fish/Grass_carp_(Ctenopharyngodon idella)/Fish_77,Healthy Fish,Bacterial Red Diseases,Dummy Classifier,3
+Healthy Fish/Silver_carp_(Hypophthalmichthys molitrix)/Fish_83,Healthy Fish,Bacterial Red Diseases,Dummy Classifier,3
+Bacterial Gill Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_2,Bacterial Gill Diseases,Healthy Fish,SVM,3
+Bacterial Gill Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_7,Bacterial Gill Diseases,Bacterial Red Diseases,SVM,3
+Bacterial Gill Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_9,Bacterial Gill Diseases,Bacterial Gill Diseases,SVM,3
+Bacterial Gill Diseases/Rui_(Labeo rohita)/Fish_15,Bacterial Gill Diseases,Bacterial Gill Diseases,SVM,3
+Bacterial Gill Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_25,Bacterial Gill Diseases,Bacterial Gill Diseases,SVM,3
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_34,Bacterial Red Diseases,Healthy Fish,SVM,3
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_45,Bacterial Red Diseases,Bacterial Red Diseases,SVM,3
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_46,Bacterial Red Diseases,Bacterial Red Diseases,SVM,3
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_52,Bacterial Red Diseases,Bacterial Red Diseases,SVM,3
+Bacterial Red Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_55,Bacterial Red Diseases,Bacterial Red Diseases,SVM,3
+Bacterial Red Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_57,Bacterial Red Diseases,Bacterial Red Diseases,SVM,3
+Bacterial Red Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_58,Bacterial Red Diseases,Bacterial Red Diseases,SVM,3
+Epizootic Ulcerative Syndrome (EUS)/Rui_(Labeo rohita)/Fish_68,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,SVM,3
+Epizootic Ulcerative Syndrome (EUS)/Rui_(Labeo rohita)/Fish_69,Epizootic Ulcerative Syndrome (EUS),Bacterial Gill Diseases,SVM,3
+Epizootic Ulcerative Syndrome (EUS)/Rui_(Labeo rohita)/Fish_72,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,SVM,3
+Healthy Fish/Grass_carp_(Ctenopharyngodon idella)/Fish_77,Healthy Fish,Healthy Fish,SVM,3
+Healthy Fish/Silver_carp_(Hypophthalmichthys molitrix)/Fish_83,Healthy Fish,Healthy Fish,SVM,3
+Bacterial Gill Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_2,Bacterial Gill Diseases,Bacterial Gill Diseases,Random Forest,3
+Bacterial Gill Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_7,Bacterial Gill Diseases,Bacterial Gill Diseases,Random Forest,3
+Bacterial Gill Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_9,Bacterial Gill Diseases,Healthy Fish,Random Forest,3
+Bacterial Gill Diseases/Rui_(Labeo rohita)/Fish_15,Bacterial Gill Diseases,Bacterial Gill Diseases,Random Forest,3
+Bacterial Gill Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_25,Bacterial Gill Diseases,Healthy Fish,Random Forest,3
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_34,Bacterial Red Diseases,Bacterial Red Diseases,Random Forest,3
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_45,Bacterial Red Diseases,Bacterial Red Diseases,Random Forest,3
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_46,Bacterial Red Diseases,Bacterial Red Diseases,Random Forest,3
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_52,Bacterial Red Diseases,Bacterial Red Diseases,Random Forest,3
+Bacterial Red Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_55,Bacterial Red Diseases,Bacterial Red Diseases,Random Forest,3
+Bacterial Red Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_57,Bacterial Red Diseases,Healthy Fish,Random Forest,3
+Bacterial Red Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_58,Bacterial Red Diseases,Bacterial Red Diseases,Random Forest,3
+Epizootic Ulcerative Syndrome (EUS)/Rui_(Labeo rohita)/Fish_68,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,Random Forest,3
+Epizootic Ulcerative Syndrome (EUS)/Rui_(Labeo rohita)/Fish_69,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,Random Forest,3
+Epizootic Ulcerative Syndrome (EUS)/Rui_(Labeo rohita)/Fish_72,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,Random Forest,3
+Healthy Fish/Grass_carp_(Ctenopharyngodon idella)/Fish_77,Healthy Fish,Healthy Fish,Random Forest,3
+Healthy Fish/Silver_carp_(Hypophthalmichthys molitrix)/Fish_83,Healthy Fish,Healthy Fish,Random Forest,3
+Bacterial Gill Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_4,Bacterial Gill Diseases,Bacterial Red Diseases,Dummy Classifier,4
+Bacterial Gill Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_8,Bacterial Gill Diseases,Bacterial Red Diseases,Dummy Classifier,4
+Bacterial Gill Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_20,Bacterial Gill Diseases,Bacterial Red Diseases,Dummy Classifier,4
+Bacterial Gill Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_22,Bacterial Gill Diseases,Bacterial Red Diseases,Dummy Classifier,4
+Bacterial Gill Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_26,Bacterial Gill Diseases,Bacterial Red Diseases,Dummy Classifier,4
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_31,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,4
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_33,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,4
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_36,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,4
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_53,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,4
+Bacterial Red Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_60,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,4
+Bacterial Red Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_61,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,4
+Bacterial Red Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_62,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,4
+Epizootic Ulcerative Syndrome (EUS)/Grass_carp_(Ctenopharyngodon idella)/Fish_66,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,Dummy Classifier,4
+Epizootic Ulcerative Syndrome (EUS)/Rui_(Labeo rohita)/Fish_67,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,Dummy Classifier,4
+Epizootic Ulcerative Syndrome (EUS)/Rui_(Labeo rohita)/Fish_70,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,Dummy Classifier,4
+Healthy Fish/Grass_carp_(Ctenopharyngodon idella)/Fish_79,Healthy Fish,Bacterial Red Diseases,Dummy Classifier,4
+Healthy Fish/Rui_(Labeo rohita)/Fish_81,Healthy Fish,Bacterial Red Diseases,Dummy Classifier,4
+Bacterial Gill Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_4,Bacterial Gill Diseases,Bacterial Red Diseases,SVM,4
+Bacterial Gill Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_8,Bacterial Gill Diseases,Epizootic Ulcerative Syndrome (EUS),SVM,4
+Bacterial Gill Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_20,Bacterial Gill Diseases,Bacterial Red Diseases,SVM,4
+Bacterial Gill Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_22,Bacterial Gill Diseases,Bacterial Gill Diseases,SVM,4
+Bacterial Gill Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_26,Bacterial Gill Diseases,Bacterial Gill Diseases,SVM,4
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_31,Bacterial Red Diseases,Bacterial Red Diseases,SVM,4
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_33,Bacterial Red Diseases,Epizootic Ulcerative Syndrome (EUS),SVM,4
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_36,Bacterial Red Diseases,Bacterial Red Diseases,SVM,4
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_53,Bacterial Red Diseases,Bacterial Red Diseases,SVM,4
+Bacterial Red Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_60,Bacterial Red Diseases,Bacterial Red Diseases,SVM,4
+Bacterial Red Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_61,Bacterial Red Diseases,Epizootic Ulcerative Syndrome (EUS),SVM,4
+Bacterial Red Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_62,Bacterial Red Diseases,Bacterial Red Diseases,SVM,4
+Epizootic Ulcerative Syndrome (EUS)/Grass_carp_(Ctenopharyngodon idella)/Fish_66,Epizootic Ulcerative Syndrome (EUS),Epizootic Ulcerative Syndrome (EUS),SVM,4
+Epizootic Ulcerative Syndrome (EUS)/Rui_(Labeo rohita)/Fish_67,Epizootic Ulcerative Syndrome (EUS),Bacterial Gill Diseases,SVM,4
+Epizootic Ulcerative Syndrome (EUS)/Rui_(Labeo rohita)/Fish_70,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,SVM,4
+Healthy Fish/Grass_carp_(Ctenopharyngodon idella)/Fish_79,Healthy Fish,Healthy Fish,SVM,4
+Healthy Fish/Rui_(Labeo rohita)/Fish_81,Healthy Fish,Healthy Fish,SVM,4
+Bacterial Gill Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_4,Bacterial Gill Diseases,Bacterial Gill Diseases,Random Forest,4
+Bacterial Gill Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_8,Bacterial Gill Diseases,Bacterial Gill Diseases,Random Forest,4
+Bacterial Gill Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_20,Bacterial Gill Diseases,Healthy Fish,Random Forest,4
+Bacterial Gill Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_22,Bacterial Gill Diseases,Bacterial Gill Diseases,Random Forest,4
+Bacterial Gill Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_26,Bacterial Gill Diseases,Bacterial Gill Diseases,Random Forest,4
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_31,Bacterial Red Diseases,Bacterial Red Diseases,Random Forest,4
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_33,Bacterial Red Diseases,Bacterial Red Diseases,Random Forest,4
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_36,Bacterial Red Diseases,Healthy Fish,Random Forest,4
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_53,Bacterial Red Diseases,Bacterial Red Diseases,Random Forest,4
+Bacterial Red Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_60,Bacterial Red Diseases,Bacterial Red Diseases,Random Forest,4
+Bacterial Red Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_61,Bacterial Red Diseases,Healthy Fish,Random Forest,4
+Bacterial Red Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_62,Bacterial Red Diseases,Bacterial Red Diseases,Random Forest,4
+Epizootic Ulcerative Syndrome (EUS)/Grass_carp_(Ctenopharyngodon idella)/Fish_66,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,Random Forest,4
+Epizootic Ulcerative Syndrome (EUS)/Rui_(Labeo rohita)/Fish_67,Epizootic Ulcerative Syndrome (EUS),Healthy Fish,Random Forest,4
+Epizootic Ulcerative Syndrome (EUS)/Rui_(Labeo rohita)/Fish_70,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,Random Forest,4
+Healthy Fish/Grass_carp_(Ctenopharyngodon idella)/Fish_79,Healthy Fish,Healthy Fish,Random Forest,4
+Healthy Fish/Rui_(Labeo rohita)/Fish_81,Healthy Fish,Healthy Fish,Random Forest,4
+Bacterial Gill Diseases/Rui_(Labeo rohita)/Fish_10,Bacterial Gill Diseases,Bacterial Red Diseases,Dummy Classifier,5
+Bacterial Gill Diseases/Rui_(Labeo rohita)/Fish_16,Bacterial Gill Diseases,Bacterial Red Diseases,Dummy Classifier,5
+Bacterial Gill Diseases/Rui_(Labeo rohita)/Fish_18,Bacterial Gill Diseases,Bacterial Red Diseases,Dummy Classifier,5
+Bacterial Gill Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_19,Bacterial Gill Diseases,Bacterial Red Diseases,Dummy Classifier,5
+Bacterial Gill Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_21,Bacterial Gill Diseases,Bacterial Red Diseases,Dummy Classifier,5
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_37,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,5
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_38,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,5
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_42,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,5
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_43,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,5
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_49,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,5
+Bacterial Red Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_56,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,5
+Bacterial Red Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_59,Bacterial Red Diseases,Bacterial Red Diseases,Dummy Classifier,5
+Epizootic Ulcerative Syndrome (EUS)/Grass_carp_(Ctenopharyngodon idella)/Fish_63,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,Dummy Classifier,5
+Epizootic Ulcerative Syndrome (EUS)/Grass_carp_(Ctenopharyngodon idella)/Fish_64,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,Dummy Classifier,5
+Epizootic Ulcerative Syndrome (EUS)/Rui_(Labeo rohita)/Fish_71,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,Dummy Classifier,5
+Healthy Fish/Silver_carp_(Hypophthalmichthys molitrix)/Fish_84,Healthy Fish,Bacterial Red Diseases,Dummy Classifier,5
+Healthy Fish/Silver_carp_(Hypophthalmichthys molitrix)/Fish_85,Healthy Fish,Bacterial Red Diseases,Dummy Classifier,5
+Bacterial Gill Diseases/Rui_(Labeo rohita)/Fish_10,Bacterial Gill Diseases,Bacterial Gill Diseases,SVM,5
+Bacterial Gill Diseases/Rui_(Labeo rohita)/Fish_16,Bacterial Gill Diseases,Healthy Fish,SVM,5
+Bacterial Gill Diseases/Rui_(Labeo rohita)/Fish_18,Bacterial Gill Diseases,Bacterial Red Diseases,SVM,5
+Bacterial Gill Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_19,Bacterial Gill Diseases,Bacterial Gill Diseases,SVM,5
+Bacterial Gill Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_21,Bacterial Gill Diseases,Bacterial Red Diseases,SVM,5
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_37,Bacterial Red Diseases,Bacterial Red Diseases,SVM,5
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_38,Bacterial Red Diseases,Bacterial Red Diseases,SVM,5
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_42,Bacterial Red Diseases,Bacterial Red Diseases,SVM,5
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_43,Bacterial Red Diseases,Bacterial Red Diseases,SVM,5
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_49,Bacterial Red Diseases,Bacterial Red Diseases,SVM,5
+Bacterial Red Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_56,Bacterial Red Diseases,Bacterial Red Diseases,SVM,5
+Bacterial Red Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_59,Bacterial Red Diseases,Bacterial Red Diseases,SVM,5
+Epizootic Ulcerative Syndrome (EUS)/Grass_carp_(Ctenopharyngodon idella)/Fish_63,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,SVM,5
+Epizootic Ulcerative Syndrome (EUS)/Grass_carp_(Ctenopharyngodon idella)/Fish_64,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,SVM,5
+Epizootic Ulcerative Syndrome (EUS)/Rui_(Labeo rohita)/Fish_71,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,SVM,5
+Healthy Fish/Silver_carp_(Hypophthalmichthys molitrix)/Fish_84,Healthy Fish,Healthy Fish,SVM,5
+Healthy Fish/Silver_carp_(Hypophthalmichthys molitrix)/Fish_85,Healthy Fish,Healthy Fish,SVM,5
+Bacterial Gill Diseases/Rui_(Labeo rohita)/Fish_10,Bacterial Gill Diseases,Healthy Fish,Random Forest,5
+Bacterial Gill Diseases/Rui_(Labeo rohita)/Fish_16,Bacterial Gill Diseases,Healthy Fish,Random Forest,5
+Bacterial Gill Diseases/Rui_(Labeo rohita)/Fish_18,Bacterial Gill Diseases,Healthy Fish,Random Forest,5
+Bacterial Gill Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_19,Bacterial Gill Diseases,Healthy Fish,Random Forest,5
+Bacterial Gill Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_21,Bacterial Gill Diseases,Healthy Fish,Random Forest,5
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_37,Bacterial Red Diseases,Bacterial Red Diseases,Random Forest,5
+Bacterial Red Diseases/Grass_carp_(Ctenopharyngodon idella)/Fish_38,Bacterial Red Diseases,Bacterial Red Diseases,Random Forest,5
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_42,Bacterial Red Diseases,Healthy Fish,Random Forest,5
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_43,Bacterial Red Diseases,Bacterial Red Diseases,Random Forest,5
+Bacterial Red Diseases/Rui_(Labeo rohita)/Fish_49,Bacterial Red Diseases,Healthy Fish,Random Forest,5
+Bacterial Red Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_56,Bacterial Red Diseases,Bacterial Red Diseases,Random Forest,5
+Bacterial Red Diseases/Silver_carp_(Hypophthalmichthys molitrix)/Fish_59,Bacterial Red Diseases,Bacterial Red Diseases,Random Forest,5
+Epizootic Ulcerative Syndrome (EUS)/Grass_carp_(Ctenopharyngodon idella)/Fish_63,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,Random Forest,5
+Epizootic Ulcerative Syndrome (EUS)/Grass_carp_(Ctenopharyngodon idella)/Fish_64,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,Random Forest,5
+Epizootic Ulcerative Syndrome (EUS)/Rui_(Labeo rohita)/Fish_71,Epizootic Ulcerative Syndrome (EUS),Bacterial Red Diseases,Random Forest,5
+Healthy Fish/Silver_carp_(Hypophthalmichthys molitrix)/Fish_84,Healthy Fish,Healthy Fish,Random Forest,5
+Healthy Fish/Silver_carp_(Hypophthalmichthys molitrix)/Fish_85,Healthy Fish,Healthy Fish,Random Forest,5

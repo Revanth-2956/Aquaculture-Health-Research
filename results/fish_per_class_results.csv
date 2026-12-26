@@ -1,0 +1,25 @@
+Level,Model,Class,Precision,Recall,F1_Score,Support
+Image,Dummy Classifier,Bacterial Gill Diseases,0.0,0.0,0.0,275
+Image,Dummy Classifier,Bacterial Red Diseases,0.3055685540477305,1.0,0.46810035842293907,653
+Image,Dummy Classifier,Epizootic Ulcerative Syndrome (EUS),0.0,0.0,0.0,332
+Image,Dummy Classifier,Healthy Fish,0.0,0.0,0.0,877
+Image,SVM,Bacterial Gill Diseases,0.5898617511520737,0.46545454545454545,0.5203252032520326,275
+Image,SVM,Bacterial Red Diseases,0.6152897657213316,0.7641653905053599,0.6816939890710383,653
+Image,SVM,Epizootic Ulcerative Syndrome (EUS),0.4444444444444444,0.2289156626506024,0.30218687872763417,332
+Image,SVM,Healthy Fish,0.8592750533049041,0.9190421892816419,0.8881542699724518,877
+Image,Random Forest,Bacterial Gill Diseases,0.7394957983193278,0.32,0.4467005076142132,275
+Image,Random Forest,Bacterial Red Diseases,0.6530343007915568,0.7580398162327718,0.7016300496102055,653
+Image,Random Forest,Epizootic Ulcerative Syndrome (EUS),0.5223880597014925,0.10542168674698796,0.17543859649122806,332
+Image,Random Forest,Healthy Fish,0.719195305951383,0.9783352337514253,0.8289855072463768,877
+Specimen,Dummy Classifier,Bacterial Gill Diseases,0.0,0.0,0.0,27
+Specimen,Dummy Classifier,Bacterial Red Diseases,0.4069767441860465,1.0,0.5785123966942148,35
+Specimen,Dummy Classifier,Epizootic Ulcerative Syndrome (EUS),0.0,0.0,0.0,14
+Specimen,Dummy Classifier,Healthy Fish,0.0,0.0,0.0,10
+Specimen,SVM,Bacterial Gill Diseases,0.875,0.5185185185185185,0.6511627906976745,27
+Specimen,SVM,Bacterial Red Diseases,0.6530612244897959,0.9142857142857143,0.7619047619047619,35
+Specimen,SVM,Epizootic Ulcerative Syndrome (EUS),0.4,0.14285714285714285,0.21052631578947367,14
+Specimen,SVM,Healthy Fish,0.625,1.0,0.7692307692307693,10
+Specimen,Random Forest,Bacterial Gill Diseases,1.0,0.37037037037037035,0.5405405405405406,27
+Specimen,Random Forest,Bacterial Red Diseases,0.6511627906976745,0.8,0.717948717948718,35
+Specimen,Random Forest,Epizootic Ulcerative Syndrome (EUS),0.0,0.0,0.0,14
+Specimen,Random Forest,Healthy Fish,0.3225806451612903,1.0,0.4878048780487805,10

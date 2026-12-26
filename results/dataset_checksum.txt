@@ -1,0 +1,3 @@
+SHA256: a93c35045672a49f54153572fb84f8f569de3d2c728db24c20d9ce5bb22c21c7
+File: Data IoTMLCQ.xlsx
+Original digest retained; personal Windows filesystem path removed for repository sharing.
